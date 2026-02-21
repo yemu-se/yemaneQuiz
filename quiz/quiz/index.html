@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="quiz.css">
+    <link rel="stylesheet" href="quizquires.css">
+</head>
+
+<body>
+  <div id="step-1">
+    <div class="quiz-container">
+        
+            <h1>Quiz configuration</h1>
+            <div class="select-category">
+                <p>select catagory</p>
+            </div>
+            <ul id="ul-el"> </ul>
+        <button id="more-subjects-btn" class="toggle-link">▾</button>    
+             <ul id="more-subjects" ></ul>
+             <button id="less-subjects-btn" class="toggle-link">▴</button>  
+
+            
+            <button id="to-step-2" class="nav-arrow">Next<span>▸</span></button>
+        </div>
+    </div>
+    <div id="step-2">
+        <div class="numberof-questions">
+            <p id="para">Number of Questions</p>
+            <ul id="no-questions">
+            </ul>
+            <button id="start-quiz">Start Quiz</button>
+            <button id="to-step-1" class="nav-arrow"><span>◂</span> Back</button>
+        </div>
+
+    </div>
+    <div class="question-contaner"></div>
+    <script src="quiz.js"></script>
+   <script type="module" src="quiz.js"></script>
+</body>
+
+</html>
